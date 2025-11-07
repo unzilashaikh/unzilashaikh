@@ -38,7 +38,7 @@
 <a id="about"></a>
 ## 🔎 About Me
 
-I’m a **Frontend & Mobile App Developer** passionate about building modern and clean UI experiences.  
+I’m a **Fullstack Web & Mobile App Developer** passionate about building modern and clean UI experiences.  
 Currently studying at **Aptech**, learning **Flutter & Firebase**, and improving through real mini-projects.
 
 I enjoy learning new technologies and converting ideas into working applications.
